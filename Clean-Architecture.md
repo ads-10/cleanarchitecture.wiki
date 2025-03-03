@@ -183,7 +183,7 @@ The **Core layer** contains globally shared resources such as themes, routes, co
  │   │   ├── /presentation
  │   │   │   ├── /screens  # HomeScreen, AddTodoScreen
  │   │   │   ├── /widgets  # TodoItem, InputField
- │   │   │   ├── /bloc     # (or ViewModel, Cubit, etc.)
+ │   │   │   ├── /providers     # (or bloc, cubit, etc.)
  │   │   ├── /domain
  │   │   │   ├── /entities  # Todo
  │   │   │   ├── /repositories  # TodoRepository
